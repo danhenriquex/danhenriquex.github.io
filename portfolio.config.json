@@ -220,7 +220,7 @@
     "Real-Time-RAG-Pipeline-with-Kafka-Event-Stream",
     "Multi-Stage-Content-Production-Pipeline-with-CrewAI",
     "Real-Time-Streaming",
-    "Kubernetes-for-Data-Engineering",
+    "Agent",
     "Machine_Learning_Project"
   ],
   "exclude": [],

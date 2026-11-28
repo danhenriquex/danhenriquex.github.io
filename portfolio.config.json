@@ -106,9 +106,9 @@
       "start": "2024-12",
       "end": "2025-09",
       "highlight": {
-        "en": "Extraction and analysis of the Paraíba Official Gazette with web scraping, NLP, RAG and multimodal OCR models (Qwen, MinerU, Llama-Cloud).",
-        "pt": "Extração e análise do Diário Oficial da Paraíba com web scraping, NLP, RAG e modelos multimodais de OCR (Qwen, MinerU, Llama-Cloud).",
-        "es": "Extracción y análisis del Diario Oficial de Paraíba con web scraping, NLP, RAG y modelos multimodales de OCR (Qwen, MinerU, Llama-Cloud)."
+        "en": "A Dagster-orchestrated Python pipeline that downloads, OCRs and analyzes the Paraíba Official Gazette: per-page routing across OCR engines and two-stage LLM act detection (82% recall on the held-out set).",
+        "pt": "Pipeline em Python orquestrado com Dagster que baixa, extrai (OCR) e analisa o Diário Oficial da Paraíba: roteamento por página entre motores de OCR e detecção de atos em dois estágios com LLM (82% de recall no conjunto de teste).",
+        "es": "Pipeline en Python orquestado con Dagster que descarga, extrae (OCR) y analiza el Diario Oficial de Paraíba: enrutamiento por página entre motores de OCR y detección de actos en dos etapas con LLM (82% de recall en el conjunto de prueba)."
       }
     },
     {

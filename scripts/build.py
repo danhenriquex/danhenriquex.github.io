@@ -812,8 +812,10 @@ def main() -> None:
     (OUT / "data").mkdir()
     (OUT / "readmes").mkdir()
 
+    titles = cfg.get("titles", {})  # optional display names: {"repo-name": "Nice Title"}
     projects = []
     for project, facts, readme_html in results:
+        project["title"] = titles.get(project["name"], project["title"])
         projects.append(project)
         if readme_html:
             (OUT / "readmes" / f"{project['name']}.html").write_text(readme_html)

@@ -39,6 +39,11 @@
   ],
   "experience": [
     {
+      "company": "Wisecare Tecnologia",
+      "role": {"en": "Mid-Level Front-End Developer", "pt": "Desenvolvedor Front-End Pleno", "es": "Desarrollador Front-End Semi Senior"},
+      "start": "2026-10"
+    },
+    {
       "company": "Sólides",
       "role": {
         "en": "Mid-Level AI Engineer",
@@ -221,8 +226,11 @@
     "Multi-Stage-Content-Production-Pipeline-with-CrewAI",
     "Real-Time-Streaming",
     "Agent",
-    "Machine_Learning_Project"
+    "laboratorio-brasil-aberto"
   ],
+  "titles": {
+    "laboratorio-brasil-aberto": "Laboratório Brasil Aberto"
+  },
   "exclude": [],
   "include_forks": false,
   "include_archived": true

@@ -89,7 +89,7 @@ function renderAbout({ profile }) {
   $('learningWrap').hidden = !profile.learning?.length;
   $('learning').innerHTML = (profile.learning || []).map((s) => `<span class="tag">${esc(pick(s))}</span>`).join('');
 
-  const period = (e) => `${fmtMonth(e.start)} – ${e.end ? fmtMonth(e.end) : '…'}${e.expected ? ` (${t('expected')})` : ''}`;
+  const period = (e) => `${fmtMonth(e.start)} – ${e.end ? fmtMonth(e.end) : t('present')}${e.expected ? ` (${t('expected')})` : ''}`;
   const shown = state.allExp ? exp : exp.slice(0, EXP_SHOWN);
   $('experienceWrap').hidden = !exp.length;
   $('experience').innerHTML = shown.map((e) => `<li>

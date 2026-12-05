@@ -6,16 +6,6 @@
     "pt": "Engenheiro de IA & Software",
     "es": "Ingeniero de IA y Software"
   },
-  "lead": {
-    "en": "I build AI systems and data pipelines — from agents and RAG to ETL and backends in production.",
-    "pt": "Construo sistemas de IA e pipelines de dados — de agentes e RAG a ETL e backends em produção.",
-    "es": "Construyo sistemas de IA y pipelines de datos — de agentes y RAG a ETL y backends en producción."
-  },
-  "tagline": {
-    "en": "My software engineering background brings architecture, code quality and continuous delivery to every AI project.",
-    "pt": "Minha base em engenharia de software leva para cada projeto de IA foco em arquitetura, qualidade de código e entrega contínua.",
-    "es": "Mi base en ingeniería de software aporta a cada proyecto de IA un enfoque en arquitectura, calidad de código y entrega continua."
-  },
   "cv": {
     "en": "cv/Danilo_Henrique_CV_EN.pdf",
     "pt": "cv/Danilo_Henrique_CV_PT.pdf",

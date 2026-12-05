@@ -59,9 +59,8 @@ function card(p) {
 function featuredCard(p) {
   const d = p.details;
   if (!d) return card(p);
-  const kind = d.kind ? `<span class="kind">${esc(t(`kind.${d.kind}`))}</span>` : '';
   return `<button class="card card-featured" type="button" data-name="${esc(p.name)}">
-    <span class="cat">${esc(tCat(p.category))}${kind}</span>
+    <span class="cat">${esc(tCat(p.category))}</span>
     <h3>${esc(p.title)}</h3>
     <p>${esc(pick(d.summary) || p.summary)}</p>
     <div class="tags">${(d.stack || p.stack.slice(0, 5)).map((s) => `<span class="tag">${esc(s)}</span>`).join('')}</div>
@@ -206,7 +205,7 @@ function clearFilters() {
 // Professional work (private repo): a featured card that opens in the dialog, with no code link.
 function caseCard(c) {
   return `<button class="card card-featured" type="button" data-name="${esc(c.id)}">
-    <span class="cat">${esc(tCat(c.category))}<span class="kind">${esc(pick(c.kind))}</span></span>
+    <span class="cat">${esc(tCat(c.category))}</span>
     <h3>${esc(pick(c.title))}</h3>
     <p>${esc(pick(c.summary))}</p>
     <div class="tags">${(c.card_stack || (c.stack || []).slice(0, 5)).map((s) => `<span class="tag">${esc(s)}</span>`).join('')}</div>
@@ -242,7 +241,6 @@ function openCase(c) {
   $('dSummary').textContent = pick(c.summary);
   $('dDetails').hidden = false;
   $('dDetails').innerHTML = [
-    `<span class="kind">${esc(pick(c.kind))}</span>`,
     c.metrics?.length ? `<dl class="case-metrics">${c.metrics.map((m) => `<div><dt>${esc(m.value)}</dt><dd>${esc(pick(m.label))}</dd></div>`).join('')}</dl>` : '',
     c.highlights ? `<h3>${esc(t('techHighlights'))}</h3><ul>${pick(c.highlights).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : '',
   ].join('');
@@ -269,7 +267,6 @@ function openProject(name) {
   $('dSummary').textContent = pick(det?.summary) || p.summary;
   $('dDetails').hidden = !det;
   $('dDetails').innerHTML = det ? [
-    det.kind ? `<span class="kind">${esc(t(`kind.${det.kind}`))}</span>` : '',
     det.highlights ? `<h3>${esc(t('techHighlights'))}</h3><ul>${pick(det.highlights).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : '',
   ].join('') : '';
   $('dLinks').innerHTML = [

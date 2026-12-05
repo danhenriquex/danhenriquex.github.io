@@ -338,7 +338,7 @@ dialog::backdrop { background: rgb(0 0 0 / .65); backdrop-filter: blur(3px); }
 /* Project dialog: highlights */
 .details { margin-top: 20px; padding: 18px 20px; border: 1px solid var(--border); border-radius: var(--radius); background: color-mix(in oklab, var(--card) 70%, var(--background)); }
 .details h3 { font: 500 12px var(--mono); color: var(--primary); margin: 14px 0 6px; letter-spacing: .02em; }
-.details .kind + h3, .details > h3:first-child { margin-top: 12px; }
+.details > :first-child { margin-top: 0; }
 .details p, .details li { font-size: 14px; line-height: 1.6; color: var(--secondary-foreground); margin: 0; }
 .details ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
 

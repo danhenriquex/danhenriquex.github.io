@@ -46,7 +46,7 @@ function card(p) {
   return `<button class="card" type="button" data-name="${esc(p.name)}">
     <span class="cat">${esc(tCat(p.category))}${autoBadge(p)}</span>
     <h3>${esc(p.title)}</h3>
-    <p>${esc(p.summary)}</p>
+    <p>${esc(pick(p.details?.summary) || p.summary)}</p>
     ${langBar(p.languages)}
     <div class="card-foot">
       <span>${esc(t('updated', { ago: ago(p.updated) }))}</span>
@@ -55,24 +55,52 @@ function card(p) {
   </button>`;
 }
 
+// Featured cards: hand-written purpose + contribution + a short stack (from project_details).
+function featuredCard(p) {
+  const d = p.details;
+  if (!d) return card(p);
+  const kind = d.kind ? `<span class="kind">${esc(t(`kind.${d.kind}`))}</span>` : '';
+  return `<button class="card card-featured" type="button" data-name="${esc(p.name)}">
+    <span class="cat">${esc(tCat(p.category))}${kind}</span>
+    <h3>${esc(p.title)}</h3>
+    <p>${esc(pick(d.summary) || p.summary)}</p>
+    ${d.contribution ? `<p class="contrib"><strong>${esc(t('myContribution'))}</strong> ${esc(pick(d.contribution))}</p>` : ''}
+    <div class="tags">${(d.stack || p.stack.slice(0, 5)).map((s) => `<span class="tag">${esc(s)}</span>`).join('')}</div>
+    <div class="card-foot">
+      <span class="more">${esc(t('seeDetails'))}</span>
+      <span class="meta">${p.homepage ? `<span>${t('live')}</span>` : `<span class="nodemo">${esc(t('noDemo'))}</span>`}</span>
+    </div>
+  </button>`;
+}
+
 // ---------------------------------------------------------------------------
 
 function renderProfile({ profile, generated_at }) {
   const headline = pick(profile.headline);
-  document.title = `${profile.name} — ${headline || t('tab.projects')}`;
+  document.title = `${profile.name} | ${headline || t('tab.projects')}`;
   $('brand').firstChild.textContent = profile.username;
   $('headline').textContent = headline ? `// ${headline}` : '';
   $('name').textContent = profile.name;
   if (profile.avatar) Object.assign($('avatar'), { src: profile.avatar, alt: profile.name, hidden: false });
-  $('tagline').textContent = pick(profile.tagline);
-  $('tagline').hidden = !$('tagline').textContent.trim();
+  for (const id of ['lead', 'tagline']) {
+    $(id).textContent = pick(profile[id]);
+    $(id).hidden = !$(id).textContent.trim();
+  }
   const links = profile.links?.length ? profile.links : [{ label: 'GitHub', url: profile.github }];
   const ext = (l, cls = '') => `<a ${cls ? `class="${cls}" ` : ''}href="${esc(l.url)}" target="_blank" rel="noopener">${esc(pick(l.label))}${cls ? ' ↗' : ''}</a>`;
   $('navLinks').innerHTML = links.map((l) => ext(l)).join('');
   const cv = pick(profile.cv);
-  $('heroCta').innerHTML = `<a class="btn primary" href="#projects" id="seeProjects">${esc(t('seeProjects'))}</a>`
-    + (cv ? `<a class="btn" href="${esc(cv)}" download title="${esc(t('cvTitle'))}">${esc(t('cv'))} ↓</a>` : '')
-    + links.map((l) => ext(l, 'btn')).join('');
+  const cvBtn = cv ? `<a class="btn" href="${esc(cv)}" download title="${esc(t('cvTitle'))}">${esc(t('cv'))} ↓</a>` : '';
+  $('heroCta').innerHTML = `<a class="btn primary" href="#featuredSection" id="seeProjects">${esc(t('seeProjects'))}</a>`
+    + cvBtn + `<a class="btn" href="#contact" data-scroll="contact">${esc(t('contactMe'))}</a>`;
+
+  // Contact section at the end of the page.
+  const c = profile.contact;
+  $('contact').hidden = !c && !profile.email;
+  $('contactTitle').textContent = pick(c?.title);
+  $('contactText').textContent = pick(c?.text);
+  $('contactCta').innerHTML = (profile.email ? `<a class="btn primary" href="mailto:${esc(profile.email)}">${esc(t('email'))} ✉</a>` : '')
+    + links.map((l) => ext(l, 'btn')).join('') + cvBtn;
   $('copyright').textContent = `© ${new Date().getFullYear()} ${profile.name}`;
   $('generated').textContent = t('synced', { ago: ago(generated_at) });
   $('langSwitch').innerHTML = LANGS.map((l) =>
@@ -86,8 +114,6 @@ function renderAbout({ profile }) {
   const edu = profile.education || [];
   $('about').hidden = !paragraphs.length && !exp.length && !edu.length;
   $('bio').innerHTML = paragraphs.map((p) => `<p>${esc(p)}</p>`).join('');
-  $('learningWrap').hidden = !profile.learning?.length;
-  $('learning').innerHTML = (profile.learning || []).map((s) => `<span class="tag">${esc(pick(s))}</span>`).join('');
 
   const period = (e) => `${fmtMonth(e.start)} – ${e.end ? fmtMonth(e.end) : t('present')}${e.expected ? ` (${t('expected')})` : ''}`;
   const shown = state.allExp ? exp : exp.slice(0, EXP_SHOWN);
@@ -105,6 +131,15 @@ function renderAbout({ profile }) {
       <div class="tl-head"><strong>${esc(pick(e.degree))}</strong><span class="tl-date">${esc(period(e))}</span></div>
       <span class="tl-org">${esc(e.school)}</span>
     </li>`).join('');
+}
+
+function renderSkills({ profile }) {
+  const groups = profile.skills || [];
+  $('skills').hidden = !groups.length;
+  $('skillGroups').innerHTML = groups.map((g) => `<div class="skill-group">
+      <h3>${esc(pick(g.group))}</h3>
+      <div class="tags">${g.items.map((s) => `<span class="tag">${esc(pick(s))}</span>`).join('')}</div>
+    </div>`).join('');
 }
 
 function renderControls(projects) {
@@ -169,7 +204,7 @@ function clearFilters() {
 function renderFeatured() {
   const featured = DATA.projects.filter((p) => p.featured);
   $('featuredSection').hidden = !featured.length;
-  $('featured').innerHTML = featured.map(card).join('');
+  $('featured').innerHTML = featured.map(featuredCard).join('');
 }
 
 // ---------------------------------------------------------------------------
@@ -181,10 +216,17 @@ function openProject(name) {
   const d = $('dialog');
   $('dCat').innerHTML = esc(tCat(p.category)) + autoBadge(p);
   $('dTitle').textContent = p.title;
-  $('dSummary').textContent = p.summary;
+  const det = p.details;
+  $('dSummary').textContent = pick(det?.summary) || p.summary;
+  $('dDetails').hidden = !det;
+  $('dDetails').innerHTML = det ? [
+    det.kind ? `<span class="kind">${esc(t(`kind.${det.kind}`))}</span>` : '',
+    det.contribution ? `<h3>${esc(t('myContribution'))}</h3><p>${esc(pick(det.contribution))}</p>` : '',
+    det.highlights ? `<h3>${esc(t('techHighlights'))}</h3><ul>${pick(det.highlights).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : '',
+  ].join('') : '';
   $('dLinks').innerHTML = [
     `<a class="btn primary" href="${esc(p.url)}" target="_blank" rel="noopener">${t('viewCode')}</a>`,
-    p.homepage ? `<a class="btn" href="${esc(p.homepage)}" target="_blank" rel="noopener">${t('liveDemo')}</a>` : '',
+    p.homepage ? `<a class="btn" href="${esc(p.homepage)}" target="_blank" rel="noopener">${t('liveDemo')}</a>` : `<span class="nodemo">${esc(t('noDemo'))}</span>`,
     `<span class="meta">${esc(t('createdUpdated', { c: fmtDate(p.created), u: fmtDate(p.updated) }))}</span>`,
   ].join('');
   $('dStack').innerHTML = p.stack.map((s) => `<span class="tag">${esc(s)}</span>`).join('');
@@ -277,6 +319,7 @@ function renderAll() {
   applyStatic();
   renderProfile(DATA);
   renderAbout(DATA);
+  renderSkills(DATA);
   renderFeatured();
   renderControls(DATA.projects);
   renderList();
@@ -310,7 +353,11 @@ function bind() {
     if (c) openProject(c.dataset.name);
     if (e.target.closest('#seeProjects')) {
       e.preventDefault();
-      goTo('projects', () => $('projectsSection'));
+      scrollToEl($('featuredSection'));
+    }
+    if (e.target.closest('[data-scroll="contact"], #navContact')) {
+      e.preventDefault();
+      scrollToEl($('contact'));
     }
   });
   // README anchor links (#section) -> GitHub prefixes heading ids with "user-content-".

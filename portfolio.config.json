@@ -6,41 +6,145 @@
     "pt": "Engenheiro de IA & Software",
     "es": "Ingeniero de IA y Software"
   },
+  "lead": {
+    "en": "I build LLM applications, RAG systems and AI agents — from architecture to production.",
+    "pt": "Construo aplicações com LLMs, sistemas RAG e agentes de IA — da arquitetura à produção.",
+    "es": "Construyo aplicaciones con LLMs, sistemas RAG y agentes de IA — de la arquitectura a producción."
+  },
+  "tagline": {
+    "en": "My software engineering background brings architecture, code quality and continuous delivery to every AI project.",
+    "pt": "Minha base em engenharia de software leva para cada projeto de IA foco em arquitetura, qualidade de código e entrega contínua.",
+    "es": "Mi base en ingeniería de software aporta a cada proyecto de IA un enfoque en arquitectura, calidad de código y entrega continua."
+  },
   "cv": {
     "en": "cv/Danilo_Henrique_CV_EN.pdf",
     "pt": "cv/Danilo_Henrique_CV_PT.pdf",
     "es": "cv/Danilo_Henrique_CV_EN.pdf"
   },
+  "email": "danilohssantana@gmail.com",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/danhenriquex"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/danilo-henrique-santana/"
+    }
+  ],
+  "contact": {
+    "title": {
+      "en": "Interested in working together?",
+      "pt": "Vamos trabalhar juntos?",
+      "es": "¿Trabajamos juntos?"
+    },
+    "text": {
+      "en": "I'm open to opportunities in AI engineering, LLM applications in production and data systems.",
+      "pt": "Estou aberto a oportunidades em engenharia de IA, aplicações com LLMs em produção e sistemas de dados.",
+      "es": "Estoy abierto a oportunidades en ingeniería de IA, aplicaciones con LLMs en producción y sistemas de datos."
+    }
+  },
   "about": {
     "en": [
-      "I'm a Data Scientist and AI Engineer who designs and ships LLM-based products: multi-agent architectures, RAG systems and production data pipelines on Google Cloud. Most recently I led the AI solutions of a sales team, building a conversational SDR agent end to end.",
-      "I started out as a software engineer — years of React, TypeScript and Java — so I bring a strong focus on architecture, code quality and continuous delivery to every AI project.",
-      "I'm finishing my Master's in Computer Science with an emphasis on AI at UFPB (expected January 2027), and I love learning: I'm always studying what's new, lately MCP, A2A, Google ADK and LangGraph."
+      "I'm an AI & Software Engineer focused on LLM applications, RAG systems, multi-agent workflows and data pipelines. Most recently I led the AI solutions of a sales team, building a conversational SDR agent end to end on Google Cloud.",
+      "I started out in software development — years of React, TypeScript and Java — so I care about architecture, maintainability and delivery, not only model behavior. I'm completing a Master's in Computer Science with an emphasis on AI at UFPB (expected January 2027)."
     ],
     "pt": [
-      "Sou Cientista de Dados e Engenheiro de IA. Projeto e coloco em produção soluções baseadas em LLMs: arquiteturas multiagente, sistemas RAG e pipelines de dados na Google Cloud. Mais recentemente, liderei as soluções de IA de um time comercial, construindo de ponta a ponta um agente SDR conversacional.",
-      "Comecei como engenheiro de software — anos de React, TypeScript e Java —, por isso levo para os projetos de IA um forte foco em arquitetura, qualidade de código e entrega contínua.",
-      "Estou finalizando o Mestrado em Informática com ênfase em IA na UFPB (previsão: janeiro de 2027) e gosto muito de aprender: estou sempre estudando o que há de novo — ultimamente MCP, A2A, Google ADK e LangGraph."
+      "Sou Engenheiro de IA e Software, com foco em aplicações com LLMs, sistemas RAG, fluxos multiagente e pipelines de dados. Mais recentemente, liderei as soluções de IA de um time comercial, construindo de ponta a ponta um agente SDR conversacional na Google Cloud.",
+      "Comecei no desenvolvimento de software — anos de React, TypeScript e Java —, por isso cuido de arquitetura, manutenibilidade e entrega, e não só do comportamento do modelo. Estou concluindo o Mestrado em Informática com ênfase em IA na UFPB (previsão: janeiro de 2027)."
     ],
     "es": [
-      "Soy Científico de Datos e Ingeniero de IA. Diseño y llevo a producción soluciones basadas en LLMs: arquitecturas multiagente, sistemas RAG y pipelines de datos en Google Cloud. Recientemente lideré las soluciones de IA de un equipo comercial, construyendo de punta a punta un agente SDR conversacional.",
-      "Empecé como ingeniero de software — años de React, TypeScript y Java —, por eso aporto a los proyectos de IA un fuerte enfoque en arquitectura, calidad de código y entrega continua.",
-      "Estoy terminando la Maestría en Informática con énfasis en IA en la UFPB (prevista para enero de 2027) y me encanta aprender: siempre estoy estudiando lo nuevo — últimamente MCP, A2A, Google ADK y LangGraph."
+      "Soy Ingeniero de IA y Software, enfocado en aplicaciones con LLMs, sistemas RAG, flujos multiagente y pipelines de datos. Recientemente lideré las soluciones de IA de un equipo comercial, construyendo de punta a punta un agente SDR conversacional en Google Cloud.",
+      "Empecé en el desarrollo de software — años de React, TypeScript y Java —, por eso cuido la arquitectura, la mantenibilidad y la entrega, no solo el comportamiento del modelo. Estoy terminando la Maestría en Informática con énfasis en IA en la UFPB (prevista para enero de 2027)."
     ]
   },
-  "learning": [
-    "Google ADK",
-    "A2A Protocol",
-    "MCP",
-    "LangGraph",
-    "n8n",
-    "Generative AI System Design",
-    "Multimodal RAG"
+  "skills": [
+    {
+      "group": {
+        "en": "AI & LLMs",
+        "pt": "IA e LLMs",
+        "es": "IA y LLMs"
+      },
+      "items": [
+        "RAG",
+        "Multi-agent systems",
+        "LangChain",
+        "LangGraph",
+        "Google ADK",
+        "MCP",
+        "A2A",
+        "Langfuse",
+        "LangSmith"
+      ]
+    },
+    {
+      "group": {
+        "en": "Machine Learning",
+        "pt": "Machine Learning",
+        "es": "Machine Learning"
+      },
+      "items": [
+        "PyTorch",
+        "TensorFlow",
+        "Scikit-learn",
+        "MLflow"
+      ]
+    },
+    {
+      "group": {
+        "en": "Data & Automation",
+        "pt": "Dados e Automação",
+        "es": "Datos y Automatización"
+      },
+      "items": [
+        "ETL",
+        "Dagster",
+        "Kafka",
+        "PostgreSQL",
+        "Redis",
+        "n8n"
+      ]
+    },
+    {
+      "group": {
+        "en": "Cloud & DevOps",
+        "pt": "Cloud e DevOps",
+        "es": "Cloud y DevOps"
+      },
+      "items": [
+        "Google Cloud",
+        "Docker",
+        "Terraform",
+        "CI/CD"
+      ]
+    },
+    {
+      "group": {
+        "en": "Software Engineering",
+        "pt": "Engenharia de Software",
+        "es": "Ingeniería de Software"
+      },
+      "items": [
+        "Python",
+        "Java",
+        "TypeScript",
+        "React",
+        "React Native",
+        "Next.js",
+        "Angular",
+        "Node.js"
+      ]
+    }
   ],
+  "learning": [],
   "experience": [
     {
       "company": "Wisecare Tecnologia",
-      "role": {"en": "Mid-Level Front-End Developer", "pt": "Desenvolvedor Front-End Pleno", "es": "Desarrollador Front-End Semi Senior"},
+      "role": {
+        "en": "Mid-Level Front-End Developer",
+        "pt": "Desenvolvedor Front-End Pleno",
+        "es": "Desarrollador Front-End Semi Senior"
+      },
       "start": "2026-10"
     },
     {
@@ -210,16 +314,6 @@
       "end": "2024-06"
     }
   ],
-  "links": [
-    {
-      "label": "GitHub",
-      "url": "https://github.com/danhenriquex"
-    },
-    {
-      "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/danilo-henrique-santana/"
-    }
-  ],
   "featured": [
     "Multi-Agent-Research-Orchestrator-with-MCP-Integration",
     "Real-Time-RAG-Pipeline-with-Kafka-Event-Stream",
@@ -229,7 +323,236 @@
     "laboratorio-brasil-aberto"
   ],
   "titles": {
-    "laboratorio-brasil-aberto": "Laboratório Brasil Aberto"
+    "laboratorio-brasil-aberto": "Laboratório Brasil Aberto",
+    "Agent": "Agent SDR"
+  },
+  "project_details": {
+    "Multi-Agent-Research-Orchestrator-with-MCP-Integration": {
+      "kind": "personal",
+      "summary": {
+        "en": "A multi-agent research system: a supervisor plans the work (ReWOO) and delegates over A2A to search, summarization and fact-check agents, each with its own MCP tools.",
+        "pt": "Sistema de pesquisa multiagente: um supervisor planeja (ReWOO) e delega via A2A a agentes de busca, resumo e checagem de fatos, cada um com suas ferramentas MCP.",
+        "es": "Sistema de investigación multiagente: un supervisor planifica (ReWOO) y delega vía A2A a agentes de búsqueda, resumen y verificación, cada uno con sus herramientas MCP."
+      },
+      "contribution": {
+        "en": "Designed the A2A + MCP architecture and built the agents, MCP servers, evaluation and observability.",
+        "pt": "Desenhei a arquitetura A2A + MCP e implementei os agentes, os servidores MCP, a avaliação e a observabilidade.",
+        "es": "Diseñé la arquitectura A2A + MCP e implementé los agentes, los servidores MCP, la evaluación y la observabilidad."
+      },
+      "highlights": {
+        "en": [
+          "A2A between agents and MCP between agent and tool, so any piece can be swapped without touching the orchestrator.",
+          "Self-healing loop: when fact-check confidence falls below 0.5, the supervisor triggers a second search pass.",
+          "Graceful degradation, streaming responses, Phoenix + LangSmith tracing and LLM-as-a-judge evaluators."
+        ],
+        "pt": [
+          "A2A entre agentes e MCP entre agente e ferramenta: qualquer peça pode ser trocada sem mexer no orquestrador.",
+          "Loop de autocorreção: se a confiança da checagem fica abaixo de 0,5, o supervisor dispara uma nova busca.",
+          "Degradação graciosa, respostas em streaming, tracing com Phoenix + LangSmith e avaliadores LLM-as-a-judge."
+        ],
+        "es": [
+          "A2A entre agentes y MCP entre agente y herramienta: cualquier pieza se cambia sin tocar el orquestador.",
+          "Bucle de autocorrección: si la confianza de la verificación cae por debajo de 0,5, el supervisor lanza otra búsqueda.",
+          "Degradación elegante, respuestas en streaming, trazas con Phoenix + LangSmith y evaluadores LLM-as-a-judge."
+        ]
+      },
+      "stack": [
+        "A2A",
+        "MCP",
+        "ChromaDB",
+        "LangSmith",
+        "Phoenix",
+        "Docker"
+      ]
+    },
+    "Real-Time-RAG-Pipeline-with-Kafka-Event-Stream": {
+      "kind": "personal",
+      "summary": {
+        "en": "Event-driven RAG: uploaded documents become Kafka events, are chunked and indexed in real time, and an agent answers questions with citations.",
+        "pt": "RAG orientado a eventos: documentos enviados viram eventos no Kafka, são fragmentados e indexados em tempo real, e um agente responde com citações.",
+        "es": "RAG orientado a eventos: los documentos subidos se vuelven eventos en Kafka, se fragmentan e indexan en tiempo real y un agente responde con citas."
+      },
+      "contribution": {
+        "en": "Built the upload service, the embedding worker, the hybrid-search RAG API and the UI.",
+        "pt": "Implementei o serviço de upload, o worker de embeddings, a API de RAG com busca híbrida e a interface.",
+        "es": "Implementé el servicio de carga, el worker de embeddings, la API de RAG con búsqueda híbrida y la interfaz."
+      },
+      "highlights": {
+        "en": [
+          "Asynchronous ingestion through Kafka, with batches of up to 20 files processed concurrently.",
+          "Hybrid search: vector similarity (ChromaDB) combined with full-text search (PostgreSQL).",
+          "TXT, Markdown and PDF (scanned too, via Tesseract OCR); cited answers; unit and integration tests."
+        ],
+        "pt": [
+          "Ingestão assíncrona pelo Kafka, com lotes de até 20 arquivos processados em paralelo.",
+          "Busca híbrida: similaridade vetorial (ChromaDB) combinada com busca full-text (PostgreSQL).",
+          "TXT, Markdown e PDF (inclusive escaneado, com OCR via Tesseract); respostas com citação; testes unitários e de integração."
+        ],
+        "es": [
+          "Ingesta asíncrona con Kafka, con lotes de hasta 20 archivos procesados en paralelo.",
+          "Búsqueda híbrida: similitud vectorial (ChromaDB) combinada con búsqueda full-text (PostgreSQL).",
+          "TXT, Markdown y PDF (también escaneado, con OCR vía Tesseract); respuestas con citas; pruebas unitarias y de integración."
+        ]
+      },
+      "stack": [
+        "Kafka",
+        "FastAPI",
+        "ChromaDB",
+        "PostgreSQL",
+        "OpenAI",
+        "Docker"
+      ]
+    },
+    "Multi-Stage-Content-Production-Pipeline-with-CrewAI": {
+      "kind": "personal",
+      "summary": {
+        "en": "From a single campaign brief, teams of CrewAI agents research, write, edit and plan the visuals of a complete marketing kit.",
+        "pt": "A partir de um único briefing, equipes de agentes CrewAI pesquisam, escrevem, revisam e planejam os visuais de um kit de marketing completo.",
+        "es": "A partir de un único briefing, equipos de agentes CrewAI investigan, escriben, editan y planifican los visuales de un kit de marketing completo."
+      },
+      "contribution": {
+        "en": "Modeled the four agent crews and built the orchestration, the API and the monitoring stack.",
+        "pt": "Modelei as quatro equipes de agentes e montei a orquestração, a API e o monitoramento.",
+        "es": "Modelé los cuatro equipos de agentes y armé la orquestación, la API y el monitoreo."
+      },
+      "highlights": {
+        "en": [
+          "Four stages: research → parallel writing (blog, social, email) → editing (brand voice, SEO) → visual brief.",
+          "Each campaign yields a blog post, an X thread, a LinkedIn post, three email variants and a design brief.",
+          "Orchestrated with Dagster, experiments tracked in MLflow, metrics in Prometheus + Grafana."
+        ],
+        "pt": [
+          "Quatro etapas: pesquisa → redação em paralelo (blog, redes, e-mail) → edição (voz da marca, SEO) → briefing visual.",
+          "Cada campanha gera post de blog, thread no X, post no LinkedIn, três variantes de e-mail e um briefing de design.",
+          "Orquestração com Dagster, experimentos no MLflow e métricas no Prometheus + Grafana."
+        ],
+        "es": [
+          "Cuatro etapas: investigación → redacción en paralelo (blog, redes, email) → edición (voz de marca, SEO) → brief visual.",
+          "Cada campaña genera un post de blog, un hilo en X, un post en LinkedIn, tres variantes de email y un brief de diseño.",
+          "Orquestación con Dagster, experimentos en MLflow y métricas en Prometheus + Grafana."
+        ]
+      },
+      "stack": [
+        "CrewAI",
+        "FastAPI",
+        "Dagster",
+        "MLflow",
+        "PostgreSQL",
+        "Grafana"
+      ]
+    },
+    "Real-Time-Streaming": {
+      "kind": "study",
+      "summary": {
+        "en": "A streaming pipeline that scrapes property listings, structures them with an LLM and processes them in real time with Kafka and Spark into Cassandra.",
+        "pt": "Pipeline de streaming que coleta anúncios de imóveis, estrutura os dados com um LLM e os processa em tempo real com Kafka e Spark até o Cassandra.",
+        "es": "Pipeline de streaming que recolecta anuncios de inmuebles, estructura los datos con un LLM y los procesa en tiempo real con Kafka y Spark hasta Cassandra."
+      },
+      "contribution": {
+        "en": "Implemented the scraper, the Kafka producer and the PySpark consumer.",
+        "pt": "Implementei a coleta, o produtor Kafka e o consumidor PySpark.",
+        "es": "Implementé la recolección, el productor Kafka y el consumidor PySpark."
+      },
+      "highlights": {
+        "en": [
+          "Scraping with Playwright, with listing details extracted by the OpenAI API.",
+          "Kafka as the event backbone and a PySpark consumer writing to Cassandra.",
+          "The whole stack runs with Docker Compose."
+        ],
+        "pt": [
+          "Coleta com Playwright e extração dos detalhes dos anúncios com a API da OpenAI.",
+          "Kafka como fila de eventos e um consumidor PySpark gravando no Cassandra.",
+          "Toda a stack sobe com Docker Compose."
+        ],
+        "es": [
+          "Recolección con Playwright y extracción de los detalles con la API de OpenAI.",
+          "Kafka como cola de eventos y un consumidor PySpark que escribe en Cassandra.",
+          "Todo el stack se levanta con Docker Compose."
+        ]
+      },
+      "stack": [
+        "Kafka",
+        "PySpark",
+        "Cassandra",
+        "Playwright",
+        "OpenAI",
+        "Docker"
+      ]
+    },
+    "Agent": {
+      "kind": "personal",
+      "summary": {
+        "en": "A multi-agent SDR chatbot built with Google ADK, with PII masking, guardrails, evaluated RAG and observability.",
+        "pt": "Chatbot SDR multiagente com Google ADK, com mascaramento de PII, guardrails, RAG avaliado e observabilidade.",
+        "es": "Chatbot SDR multiagente con Google ADK, con enmascaramiento de PII, guardrails, RAG evaluado y observabilidad."
+      },
+      "contribution": {
+        "en": "Implemented all six roadmap parts: skeleton, PII, guardrails, RAG, observability and evaluation.",
+        "pt": "Implementei as seis partes do roteiro: esqueleto, PII, guardrails, RAG, observabilidade e avaliação.",
+        "es": "Implementé las seis partes de la hoja de ruta: esqueleto, PII, guardrails, RAG, observabilidad y evaluación."
+      },
+      "highlights": {
+        "en": [
+          "PII is masked before reaching the model (Presidio; CPF/CNPJ hashed with a secret salt).",
+          "Three guardrail layers: prompt-injection detection, a tool allowlist and output-policy validation.",
+          "RAG behind an MCP server with Dagster ingestion; Phoenix + Langfuse; LLM-as-judge eval set; Cloud Run deploy via Terraform."
+        ],
+        "pt": [
+          "O PII é mascarado antes de chegar ao modelo (Presidio; CPF/CNPJ com hash e salt secreto).",
+          "Três camadas de guardrails: detecção de prompt injection, allowlist de ferramentas e validação da resposta.",
+          "RAG atrás de um servidor MCP com ingestão no Dagster; Phoenix + Langfuse; eval set com LLM-as-judge; deploy no Cloud Run via Terraform."
+        ],
+        "es": [
+          "El PII se enmascara antes de llegar al modelo (Presidio; CPF/CNPJ con hash y salt secreto).",
+          "Tres capas de guardrails: detección de prompt injection, allowlist de herramientas y validación de la respuesta.",
+          "RAG detrás de un servidor MCP con ingesta en Dagster; Phoenix + Langfuse; eval set con LLM-as-judge; despliegue en Cloud Run vía Terraform."
+        ]
+      },
+      "stack": [
+        "Google ADK",
+        "MCP",
+        "ChromaDB",
+        "Dagster",
+        "FastAPI",
+        "Terraform"
+      ]
+    },
+    "laboratorio-brasil-aberto": {
+      "kind": "wip",
+      "summary": {
+        "en": "A personal lab to explore Brazil through public data and official sources, comparing technologies (Python, Java, Go, Rust) with spec-driven development.",
+        "pt": "Laboratório pessoal para explorar o Brasil por meio de dados públicos e fontes oficiais, comparando tecnologias (Python, Java, Go, Rust) com desenvolvimento orientado por especificação.",
+        "es": "Laboratorio personal para explorar Brasil a través de datos públicos y fuentes oficiales, comparando tecnologías (Python, Java, Go, Rust) con desarrollo guiado por especificación."
+      },
+      "contribution": {
+        "en": "Defined the project constitution, the source catalog with verification levels and the experiment roadmap.",
+        "pt": "Defini a constituição do projeto, o catálogo de fontes com grau de verificação e o roteiro de experimentos.",
+        "es": "Definí la constitución del proyecto, el catálogo de fuentes con grado de verificación y la hoja de ruta de experimentos."
+      },
+      "highlights": {
+        "en": [
+          "Spec Kit with Claude Code: specify → plan → implement → converge.",
+          "Catalog of public sources, each with a verification level and its own record.",
+          "Decisions recorded as ADRs and results documented per experiment."
+        ],
+        "pt": [
+          "Spec Kit com Claude Code: especificar → planejar → implementar → convergir.",
+          "Catálogo de fontes públicas, cada uma com grau de verificação e ficha própria.",
+          "Decisões registradas em ADRs e resultados documentados por experimento."
+        ],
+        "es": [
+          "Spec Kit con Claude Code: especificar → planificar → implementar → converger.",
+          "Catálogo de fuentes públicas, cada una con grado de verificación y ficha propia.",
+          "Decisiones registradas en ADRs y resultados documentados por experimento."
+        ]
+      },
+      "stack": [
+        "Python",
+        "Java",
+        "FastAPI",
+        "Spec Kit"
+      ]
+    }
   },
   "exclude": [],
   "include_forks": false,

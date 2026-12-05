@@ -812,10 +812,13 @@ def main() -> None:
     (OUT / "data").mkdir()
     (OUT / "readmes").mkdir()
 
+    details = cfg.get("project_details", {})
     titles = cfg.get("titles", {})  # optional display names: {"repo-name": "Nice Title"}
     projects = []
     for project, facts, readme_html in results:
         project["title"] = titles.get(project["name"], project["title"])
+        if project["name"] in details:  # hand-written purpose/contribution/highlights
+            project["details"] = details[project["name"]]
         projects.append(project)
         if readme_html:
             (OUT / "readmes" / f"{project['name']}.html").write_text(readme_html)
@@ -829,7 +832,11 @@ def main() -> None:
         "username": owner,
         "name": cfg.get("name") or user.get("name") or owner,
         "headline": cfg.get("headline") or user.get("bio") or "",
+        "lead": cfg.get("lead", ""),
         "tagline": cfg.get("tagline", ""),
+        "email": cfg.get("email"),
+        "contact": cfg.get("contact"),
+        "skills": cfg.get("skills", []),
         "cv": cfg.get("cv"),
         "about": cfg.get("about", []),
         "learning": cfg.get("learning", []),

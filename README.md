@@ -22,6 +22,10 @@ Edit `portfolio.config.json`:
 | `exclude` | repos never shown |
 | `headline`, `tagline`, `links` | hero text, and the header/hero buttons (GitHub, LinkedIn, CV…). Text can be a string or `{"en": …, "pt": …, "es": …}` |
 | `titles` | optional display names for cards, e.g. `{"laboratorio-brasil-aberto": "Laboratório Brasil Aberto"}` |
+| `lead`, `tagline` | hero statement and the supporting line under it |
+| `email`, `contact` | the contact section at the end of the page (`contact.title`, `contact.text`) |
+| `skills` | grouped skills: `[{"group": …, "items": [...]}]` |
+| `project_details` | per featured repo: `summary`, `contribution`, `highlights` (list), `stack` (short list), `kind` (`personal`, `study` or `wip`) |
 | `include_forks`, `include_archived` | include forks / archived repos |
 
 From GitHub itself (no code change): add the topic **`featured`** to feature a repo, **`portfolio-hide`** to hide it.

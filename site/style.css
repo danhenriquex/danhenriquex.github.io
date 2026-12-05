@@ -69,6 +69,8 @@ button { font: inherit; color: inherit; }
 .langs-switch button:hover { color: var(--foreground); }
 .langs-switch button[aria-pressed="true"] { background: var(--secondary); color: var(--foreground); }
 .topnav a { transition: color .15s; }
+.navcontact { color: var(--muted-foreground); }
+@media (max-width: 600px) { #navLinks { display: none; } }
 @media (max-width: 480px) { .topnav { gap: 14px; font-size: 15px; } .tab { padding: 6px 14px; } .langs-switch button { padding: 5px 9px; font-size: 12px; } }
 
 /* Hero --------------------------------------------------------------------- */
@@ -84,7 +86,8 @@ button { font: inherit; color: inherit; }
 .eyebrow { margin: 0 0 16px; font: 500 clamp(16px, 1.1rem + .4vw, 20px) var(--mono); letter-spacing: .01em; color: var(--primary); }
 .hero h1 { font-size: 48px; line-height: 1; font-weight: 600; letter-spacing: -.025em; }
 @media (min-width: 768px) { .hero h1 { font-size: 72px; } }
-.tagline { margin: 24px 0 0; max-width: 36rem; font-size: 18px; line-height: 1.55; color: var(--muted-foreground); }
+.lead { margin: 28px 0 0; max-width: 40rem; font-size: clamp(20px, 1.1rem + .8vw, 26px); line-height: 1.35; font-weight: 500; letter-spacing: -.01em; color: var(--foreground); }
+.tagline { margin: 16px 0 0; max-width: 36rem; font-size: 17px; line-height: 1.6; color: var(--muted-foreground); }
 .hero-cta { margin-top: 40px; display: flex; gap: 12px; flex-wrap: wrap; }
 .btn {
   display: inline-flex; align-items: center; gap: 6px; border-radius: .5rem; padding: 10px 20px;
@@ -322,3 +325,38 @@ dialog::backdrop { background: rgb(0 0 0 / .65); backdrop-filter: blur(3px); }
   @keyframes panel-fade { from { opacity: 0; } to { opacity: 1; } }
   .enter, .enter .card, .enter .viz-card { animation-name: panel-fade; }
 }
+
+/* Featured cards: purpose, contribution and a short stack ------------------- */
+.kind { font: 10.5px var(--mono); color: var(--muted-foreground); border: 1px solid var(--border); border-radius: 999px; padding: 1px 8px; }
+.card-featured > p { flex: 0 0 auto; -webkit-line-clamp: 4; }
+.card-featured .tags { margin-top: auto; padding-top: 16px; }
+.card .contrib { margin-top: 12px; font-size: 13px; line-height: 1.5; color: var(--secondary-foreground); -webkit-line-clamp: 4; }
+.contrib strong { display: block; font: 500 11px var(--mono); color: var(--primary); margin-bottom: 2px; letter-spacing: .02em; }
+.card-foot .more { color: var(--primary); }
+.nodemo { font: 11px var(--mono); color: var(--muted-foreground); opacity: .8; }
+.sheet-links .nodemo { border: 1px dashed var(--border); border-radius: 999px; padding: 3px 10px; }
+
+/* Project dialog: contribution + highlights */
+.details { margin-top: 20px; padding: 18px 20px; border: 1px solid var(--border); border-radius: var(--radius); background: color-mix(in oklab, var(--card) 70%, var(--background)); }
+.details h3 { font: 500 12px var(--mono); color: var(--primary); margin: 14px 0 6px; letter-spacing: .02em; }
+.details .kind + h3, .details > h3:first-child { margin-top: 12px; }
+.details p, .details li { font-size: 14px; line-height: 1.6; color: var(--secondary-foreground); margin: 0; }
+.details ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+
+/* Skills */
+.skill-groups { display: grid; gap: 20px 32px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 640px) { .skill-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .skill-groups { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.skill-group h3 { font-size: 14px; font-weight: 500; margin-bottom: 10px; }
+.skill-group .tag { font-size: 12px; padding: 3px 9px; }
+
+/* Contact */
+.contact { margin-top: 16px; padding: 48px 32px; border: 1px solid color-mix(in oklab, var(--primary) 35%, var(--border)); border-radius: calc(var(--radius) * 1.5);
+  background: radial-gradient(120% 140% at 0% 0%, color-mix(in oklab, var(--primary) 14%, transparent), transparent 60%), var(--card); margin-bottom: 80px; padding-bottom: 48px; }
+.contact h2 { font-size: clamp(24px, 3vw, 32px); font-weight: 600; letter-spacing: -.02em; }
+.contact p { margin: 12px 0 0; max-width: 40rem; color: var(--muted-foreground); font-size: 16px; line-height: 1.6; }
+.contact .hero-cta { margin-top: 28px; }
+@media (max-width: 480px) { .contact { padding: 32px 20px; } }
+
+/* Keyboard focus on every interactive element */
+a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, .card:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }

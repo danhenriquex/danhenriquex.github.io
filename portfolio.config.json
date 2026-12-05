@@ -45,17 +45,17 @@
     }
   },
   "about": {
-    "en": [
-      "I'm an AI & Software Engineer focused on LLM applications, RAG systems, multi-agent workflows and data pipelines. I also work on data engineering and backend: I built a Dagster + PostgreSQL ETL pipeline that OCRs and analyzes the Paraíba Official Gazette, and most recently I led the AI solutions of a sales team on Google Cloud.",
-      "I started out in software development — years of React, TypeScript and Java — so I care about architecture, maintainability and delivery, not only model behavior. I'm completing a Master's in Computer Science with an emphasis on AI at UFPB (expected January 2027)."
-    ],
     "pt": [
-      "Sou Engenheiro de IA e Software, com foco em aplicações com LLMs, sistemas RAG, fluxos multiagente e pipelines de dados. Também atuo em engenharia de dados e backend: construí um pipeline ETL com Dagster e PostgreSQL que extrai (OCR) e analisa o Diário Oficial da Paraíba e, mais recentemente, liderei as soluções de IA de um time comercial na Google Cloud.",
-      "Comecei no desenvolvimento de software — anos de React, TypeScript e Java —, por isso cuido de arquitetura, manutenibilidade e entrega, e não só do comportamento do modelo. Estou concluindo o Mestrado em Informática com ênfase em IA na UFPB (previsão: janeiro de 2027)."
+      "Sou Engenheiro de IA e Software. Trabalho com aplicações de LLMs, sistemas RAG e agentes de IA, e também com backend e pipelines de dados.",
+      "Também tenho experiência em desenvolvimento front-end e mobile, com React, React Native e TypeScript. Hoje estou concluindo o mestrado em Informática, com ênfase em IA, na UFPB."
+    ],
+    "en": [
+      "I'm an AI & Software Engineer. I work on LLM applications, RAG systems and AI agents, as well as backend and data pipelines.",
+      "I also have experience in front-end and mobile development with React, React Native and TypeScript. I'm currently finishing my Master's in Computer Science, with an emphasis on AI, at UFPB."
     ],
     "es": [
-      "Soy Ingeniero de IA y Software, enfocado en aplicaciones con LLMs, sistemas RAG, flujos multiagente y pipelines de datos. También trabajo en ingeniería de datos y backend: construí un pipeline ETL con Dagster y PostgreSQL que extrae (OCR) y analiza el Diario Oficial de Paraíba y, recientemente, lideré las soluciones de IA de un equipo comercial en Google Cloud.",
-      "Empecé en el desarrollo de software — años de React, TypeScript y Java —, por eso cuido la arquitectura, la mantenibilidad y la entrega, no solo el comportamiento del modelo. Estoy terminando la Maestría en Informática con énfasis en IA en la UFPB (prevista para enero de 2027)."
+      "Soy Ingeniero de IA y Software. Trabajo con aplicaciones de LLMs, sistemas RAG y agentes de IA, y también con backend y pipelines de datos.",
+      "También tengo experiencia en desarrollo front-end y mobile, con React, React Native y TypeScript. Actualmente estoy terminando la maestría en Informática, con énfasis en IA, en la UFPB."
     ]
   },
   "skills": [

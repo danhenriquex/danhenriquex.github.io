@@ -351,11 +351,6 @@
         "pt": "Pipeline em Python que descobre, baixa, extrai (OCR) e analisa cada edição do Diário Oficial da Paraíba para encontrar atos de cooperação internacional, substituindo workflows do n8n por um monólito modular orquestrado com Dagster.",
         "es": "Pipeline en Python que descubre, descarga, extrae (OCR) y analiza cada edición del Diario Oficial de Paraíba para encontrar actos de cooperación internacional, reemplazando workflows de n8n por un monolito modular orquestado con Dagster."
       },
-      "contribution": {
-        "en": "Lead developer: designed the architecture, wrote the specs and ADRs, and built the queue, OCR routing, LLM detection, deployment and observability.",
-        "pt": "Desenvolvedor principal: desenhei a arquitetura, escrevi as specs e os ADRs e construí a fila, o roteamento de OCR, a detecção com LLM, o deploy e a observabilidade.",
-        "es": "Desarrollador principal: diseñé la arquitectura, escribí las specs y los ADRs y construí la cola, el enrutamiento de OCR, la detección con LLM, el despliegue y la observabilidad."
-      },
       "highlights": {
         "en": [
           "ETL backbone: a transactional PostgreSQL queue with atomic claims, leases and a reaper; ports and adapters; versioned SQL migrations; no ORM.",
@@ -444,11 +439,6 @@
         "pt": "Sistema de pesquisa multiagente: um supervisor planeja (ReWOO) e delega via A2A a agentes de busca, resumo e checagem de fatos, cada um com suas ferramentas MCP.",
         "es": "Sistema de investigación multiagente: un supervisor planifica (ReWOO) y delega vía A2A a agentes de búsqueda, resumen y verificación, cada uno con sus herramientas MCP."
       },
-      "contribution": {
-        "en": "Designed the A2A + MCP architecture and built the agents, MCP servers, evaluation and observability.",
-        "pt": "Desenhei a arquitetura A2A + MCP e implementei os agentes, os servidores MCP, a avaliação e a observabilidade.",
-        "es": "Diseñé la arquitectura A2A + MCP e implementé los agentes, los servidores MCP, la evaluación y la observabilidad."
-      },
       "highlights": {
         "en": [
           "A2A between agents and MCP between agent and tool, so any piece can be swapped without touching the orchestrator.",
@@ -481,11 +471,6 @@
         "en": "Event-driven RAG: uploaded documents become Kafka events, are chunked and indexed in real time, and an agent answers questions with citations.",
         "pt": "RAG orientado a eventos: documentos enviados viram eventos no Kafka, são fragmentados e indexados em tempo real, e um agente responde com citações.",
         "es": "RAG orientado a eventos: los documentos subidos se vuelven eventos en Kafka, se fragmentan e indexan en tiempo real y un agente responde con citas."
-      },
-      "contribution": {
-        "en": "Built the upload service, the embedding worker, the hybrid-search RAG API and the UI.",
-        "pt": "Implementei o serviço de upload, o worker de embeddings, a API de RAG com busca híbrida e a interface.",
-        "es": "Implementé el servicio de carga, el worker de embeddings, la API de RAG con búsqueda híbrida y la interfaz."
       },
       "highlights": {
         "en": [
@@ -520,11 +505,6 @@
         "pt": "A partir de um único briefing, equipes de agentes CrewAI pesquisam, escrevem, revisam e planejam os visuais de um kit de marketing completo.",
         "es": "A partir de un único briefing, equipos de agentes CrewAI investigan, escriben, editan y planifican los visuales de un kit de marketing completo."
       },
-      "contribution": {
-        "en": "Modeled the four agent crews and built the orchestration, the API and the monitoring stack.",
-        "pt": "Modelei as quatro equipes de agentes e montei a orquestração, a API e o monitoramento.",
-        "es": "Modelé los cuatro equipos de agentes y armé la orquestación, la API y el monitoreo."
-      },
       "highlights": {
         "en": [
           "Four stages: research → parallel writing (blog, social, email) → editing (brand voice, SEO) → visual brief.",
@@ -557,11 +537,6 @@
         "en": "A streaming pipeline that scrapes property listings, structures them with an LLM and processes them in real time with Kafka and Spark into Cassandra.",
         "pt": "Pipeline de streaming que coleta anúncios de imóveis, estrutura os dados com um LLM e os processa em tempo real com Kafka e Spark até o Cassandra.",
         "es": "Pipeline de streaming que recolecta anuncios de inmuebles, estructura los datos con un LLM y los procesa en tiempo real con Kafka y Spark hasta Cassandra."
-      },
-      "contribution": {
-        "en": "Implemented the scraper, the Kafka producer and the PySpark consumer.",
-        "pt": "Implementei a coleta, o produtor Kafka e o consumidor PySpark.",
-        "es": "Implementé la recolección, el productor Kafka y el consumidor PySpark."
       },
       "highlights": {
         "en": [
@@ -596,11 +571,6 @@
         "pt": "Chatbot SDR multiagente com Google ADK, com mascaramento de PII, guardrails, RAG avaliado e observabilidade.",
         "es": "Chatbot SDR multiagente con Google ADK, con enmascaramiento de PII, guardrails, RAG evaluado y observabilidad."
       },
-      "contribution": {
-        "en": "Implemented all six roadmap parts: skeleton, PII, guardrails, RAG, observability and evaluation.",
-        "pt": "Implementei as seis partes do roteiro: esqueleto, PII, guardrails, RAG, observabilidade e avaliação.",
-        "es": "Implementé las seis partes de la hoja de ruta: esqueleto, PII, guardrails, RAG, observabilidad y evaluación."
-      },
       "highlights": {
         "en": [
           "PII is masked before reaching the model (Presidio; CPF/CNPJ hashed with a secret salt).",
@@ -633,11 +603,6 @@
         "en": "A personal lab to explore Brazil through public data and official sources, comparing technologies (Python, Java, Go, Rust) with spec-driven development.",
         "pt": "Laboratório pessoal para explorar o Brasil por meio de dados públicos e fontes oficiais, comparando tecnologias (Python, Java, Go, Rust) com desenvolvimento orientado por especificação.",
         "es": "Laboratorio personal para explorar Brasil a través de datos públicos y fuentes oficiales, comparando tecnologías (Python, Java, Go, Rust) con desarrollo guiado por especificación."
-      },
-      "contribution": {
-        "en": "Defined the project constitution, the source catalog with verification levels and the experiment roadmap.",
-        "pt": "Defini a constituição do projeto, o catálogo de fontes com grau de verificação e o roteiro de experimentos.",
-        "es": "Definí la constitución del proyecto, el catálogo de fuentes con grado de verificación y la hoja de ruta de experimentos."
       },
       "highlights": {
         "en": [

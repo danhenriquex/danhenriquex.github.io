@@ -326,17 +326,15 @@ dialog::backdrop { background: rgb(0 0 0 / .65); backdrop-filter: blur(3px); }
   .enter, .enter .card, .enter .viz-card { animation-name: panel-fade; }
 }
 
-/* Featured cards: purpose, contribution and a short stack ------------------- */
+/* Featured cards: purpose and a short stack ---------------------------------- */
 .kind { font: 10.5px var(--mono); color: var(--muted-foreground); border: 1px solid var(--border); border-radius: 999px; padding: 1px 8px; }
-.card-featured > p { flex: 0 0 auto; -webkit-line-clamp: 4; }
+.card-featured > p { flex: 0 0 auto; -webkit-line-clamp: 5; }
 .card-featured .tags { margin-top: auto; padding-top: 16px; }
-.card .contrib { margin-top: 12px; font-size: 13px; line-height: 1.5; color: var(--secondary-foreground); -webkit-line-clamp: 4; }
-.contrib strong { display: block; font: 500 11px var(--mono); color: var(--primary); margin-bottom: 2px; letter-spacing: .02em; }
 .card-foot .more { color: var(--primary); }
 .nodemo { font: 11px var(--mono); color: var(--muted-foreground); opacity: .8; }
 .sheet-links .nodemo { border: 1px dashed var(--border); border-radius: 999px; padding: 3px 10px; }
 
-/* Project dialog: contribution + highlights */
+/* Project dialog: highlights */
 .details { margin-top: 20px; padding: 18px 20px; border: 1px solid var(--border); border-radius: var(--radius); background: color-mix(in oklab, var(--card) 70%, var(--background)); }
 .details h3 { font: 500 12px var(--mono); color: var(--primary); margin: 14px 0 6px; letter-spacing: .02em; }
 .details .kind + h3, .details > h3:first-child { margin-top: 12px; }
@@ -371,7 +369,6 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 @media (min-width: 960px) { .case { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 40px; padding: 32px; } }
 .case h3 { margin-top: 10px; font-size: clamp(19px, 1rem + .6vw, 23px); font-weight: 600; letter-spacing: -.015em; line-height: 1.3; }
 .case-summary { margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: var(--muted-foreground); }
-.case .contrib { margin: 16px 0 0; font-size: 14px; line-height: 1.55; color: var(--secondary-foreground); }
 .case-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 22px 0 0; }
 .case-metrics div { border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; background: color-mix(in oklab, var(--background) 40%, var(--card)); }
 .case-metrics dt { font: 600 20px var(--mono); color: var(--foreground); letter-spacing: -.01em; }

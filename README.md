@@ -25,7 +25,7 @@ Edit `portfolio.config.json`:
 | `lead`, `tagline` | hero statement and the supporting line under it |
 | `email`, `contact` | the contact section at the end of the page (`contact.title`, `contact.text`) |
 | `skills` | grouped skills: `[{"group": …, "items": [...]}]` |
-| `project_details` | per featured repo: `summary`, `contribution`, `highlights` (list), `stack` (short list), `kind` (`personal`, `study` or `wip`) |
+| `project_details` | per featured repo: `summary`, `highlights` (list), `stack` (short list), `kind` (`personal`, `study` or `wip`) |
 | `include_forks`, `include_archived` | include forks / archived repos |
 
 From GitHub itself (no code change): add the topic **`featured`** to feature a repo, **`portfolio-hide`** to hide it.

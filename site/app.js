@@ -55,7 +55,7 @@ function card(p) {
   </button>`;
 }
 
-// Featured cards: hand-written purpose + contribution + a short stack (from project_details).
+// Featured cards: hand-written purpose + a short stack (from project_details).
 function featuredCard(p) {
   const d = p.details;
   if (!d) return card(p);
@@ -64,7 +64,6 @@ function featuredCard(p) {
     <span class="cat">${esc(tCat(p.category))}${kind}</span>
     <h3>${esc(p.title)}</h3>
     <p>${esc(pick(d.summary) || p.summary)}</p>
-    ${d.contribution ? `<p class="contrib"><strong>${esc(t('myContribution'))}</strong> ${esc(pick(d.contribution))}</p>` : ''}
     <div class="tags">${(d.stack || p.stack.slice(0, 5)).map((s) => `<span class="tag">${esc(s)}</span>`).join('')}</div>
     <div class="card-foot">
       <span class="more">${esc(t('seeDetails'))}</span>
@@ -209,7 +208,6 @@ function renderCases({ profile }) {
         <span class="cat">${esc(pick(c.org))}<span class="kind">${esc(pick(c.kind))}</span></span>
         <h3>${esc(pick(c.title))}</h3>
         <p class="case-summary">${esc(pick(c.summary))}</p>
-        ${c.contribution ? `<p class="contrib"><strong>${esc(t('myContribution'))}</strong> ${esc(pick(c.contribution))}</p>` : ''}
         ${c.metrics?.length ? `<dl class="case-metrics">${c.metrics.map((m) => `<div><dt>${esc(m.value)}</dt><dd>${esc(pick(m.label))}</dd></div>`).join('')}</dl>` : ''}
       </div>
       <div class="case-side">
@@ -241,7 +239,6 @@ function openProject(name) {
   $('dDetails').hidden = !det;
   $('dDetails').innerHTML = det ? [
     det.kind ? `<span class="kind">${esc(t(`kind.${det.kind}`))}</span>` : '',
-    det.contribution ? `<h3>${esc(t('myContribution'))}</h3><p>${esc(pick(det.contribution))}</p>` : '',
     det.highlights ? `<h3>${esc(t('techHighlights'))}</h3><ul>${pick(det.highlights).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : '',
   ].join('') : '';
   $('dLinks').innerHTML = [

@@ -203,36 +203,64 @@ function clearFilters() {
   renderList();
 }
 
-// Professional case studies (private work): everything shown inline, no code link.
-function renderCases({ profile }) {
-  const cases = profile.case_studies || [];
-  $('caseStudies').innerHTML = cases.map((c) => `<article class="case">
-      <div class="case-main">
-        <span class="cat">${esc(pick(c.org))}<span class="kind">${esc(pick(c.kind))}</span></span>
-        <h3>${esc(pick(c.title))}</h3>
-        <p class="case-summary">${esc(pick(c.summary))}</p>
-        ${c.metrics?.length ? `<dl class="case-metrics">${c.metrics.map((m) => `<div><dt>${esc(m.value)}</dt><dd>${esc(pick(m.label))}</dd></div>`).join('')}</dl>` : ''}
-      </div>
-      <div class="case-side">
-        <h4>${esc(t('techHighlights'))}</h4>
-        <ul>${(pick(c.highlights) || []).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>
-        <div class="tags">${(c.stack || []).map((s) => `<span class="tag">${esc(s)}</span>`).join('')}</div>
-      </div>
-    </article>`).join('');
+// Professional work (private repo): a featured card that opens in the dialog, with no code link.
+function caseCard(c) {
+  return `<button class="card card-featured" type="button" data-name="${esc(c.id)}">
+    <span class="cat">${esc(tCat(c.category))}<span class="kind">${esc(pick(c.kind))}</span></span>
+    <h3>${esc(pick(c.title))}</h3>
+    <p>${esc(pick(c.summary))}</p>
+    <div class="tags">${(c.card_stack || (c.stack || []).slice(0, 5)).map((s) => `<span class="tag">${esc(s)}</span>`).join('')}</div>
+    <div class="card-foot">
+      <span class="more">${esc(t('seeDetails'))}</span>
+      <span class="meta"><span class="nodemo">${esc(t('privateRepo'))}</span></span>
+    </div>
+  </button>`;
 }
 
+const findCase = (id) => (DATA.profile.case_studies || []).find((c) => c.id === id);
+
 function renderFeatured() {
-  const featured = DATA.projects.filter((p) => p.featured);
-  renderCases(DATA);
-  $('featuredSection').hidden = !featured.length && !DATA.profile.case_studies?.length;
-  $('featured').innerHTML = featured.map(featuredCard).join('');
+  const order = DATA.profile.featured || [];
+  const items = order.map((n) => {
+    const c = findCase(n);
+    if (c) return caseCard(c);
+    const p = DATA.projects.find((x) => x.name === n && x.featured);
+    return p ? featuredCard(p) : '';
+  });
+  // Projects marked featured by topic, not listed in the config order.
+  DATA.projects.filter((p) => p.featured && !order.includes(p.name)).forEach((p) => items.push(featuredCard(p)));
+  const html = items.join('');
+  $('featuredSection').hidden = !html;
+  $('featured').innerHTML = html;
+}
+
+function openCase(c) {
+  state.open = c.id;
+  const d = $('dialog');
+  $('dCat').innerHTML = esc(tCat(c.category));
+  $('dTitle').textContent = pick(c.title);
+  $('dSummary').textContent = pick(c.summary);
+  $('dDetails').hidden = false;
+  $('dDetails').innerHTML = [
+    `<span class="kind">${esc(pick(c.kind))}</span>`,
+    c.metrics?.length ? `<dl class="case-metrics">${c.metrics.map((m) => `<div><dt>${esc(m.value)}</dt><dd>${esc(pick(m.label))}</dd></div>`).join('')}</dl>` : '',
+    c.highlights ? `<h3>${esc(t('techHighlights'))}</h3><ul>${pick(c.highlights).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : '',
+  ].join('');
+  $('dLinks').innerHTML = `<span class="nodemo">${esc(t('privateRepo'))}</span>`;
+  $('dStack').innerHTML = (c.stack || []).map((s) => `<span class="tag">${esc(s)}</span>`).join('');
+  $('dLangs').innerHTML = '';
+  $('dReadme').innerHTML = '';
+  $('dReadme').hidden = true;
+  if (!d.open) d.showModal();
+  d.querySelector('.sheet').scrollTop = 0;
+  if (location.hash !== `#${encodeURIComponent(c.id)}`) history.replaceState(null, '', `#${encodeURIComponent(c.id)}`);
 }
 
 // ---------------------------------------------------------------------------
 
 function openProject(name) {
   const p = DATA.projects.find((x) => x.name === name);
-  if (!p) return;
+  if (!p) { const c = findCase(name); if (c) openCase(c); return; }
   state.open = name;
   const d = $('dialog');
   $('dCat').innerHTML = esc(tCat(p.category)) + autoBadge(p);
@@ -253,6 +281,7 @@ function openProject(name) {
   $('dLangs').innerHTML = langBar(p.languages, 5);
 
   const readme = $('dReadme');
+  readme.hidden = false;
   if (p.readme) {
     readme.innerHTML = `<p class="note">${esc(t('readmeLoading'))}</p>`;
     fetch(p.readme).then((r) => (r.ok ? r.text() : Promise.reject()))

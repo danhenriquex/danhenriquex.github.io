@@ -838,6 +838,7 @@ def main() -> None:
         "contact": cfg.get("contact"),
         "skills": cfg.get("skills", []),
         "case_studies": cfg.get("case_studies", []),
+        "featured": featured,
         "cv": cfg.get("cv"),
         "about": cfg.get("about", []),
         "learning": cfg.get("learning", []),

@@ -201,9 +201,29 @@ function clearFilters() {
   renderList();
 }
 
+// Professional case studies (private work): everything shown inline, no code link.
+function renderCases({ profile }) {
+  const cases = profile.case_studies || [];
+  $('caseStudies').innerHTML = cases.map((c) => `<article class="case">
+      <div class="case-main">
+        <span class="cat">${esc(pick(c.org))}<span class="kind">${esc(pick(c.kind))}</span></span>
+        <h3>${esc(pick(c.title))}</h3>
+        <p class="case-summary">${esc(pick(c.summary))}</p>
+        ${c.contribution ? `<p class="contrib"><strong>${esc(t('myContribution'))}</strong> ${esc(pick(c.contribution))}</p>` : ''}
+        ${c.metrics?.length ? `<dl class="case-metrics">${c.metrics.map((m) => `<div><dt>${esc(m.value)}</dt><dd>${esc(pick(m.label))}</dd></div>`).join('')}</dl>` : ''}
+      </div>
+      <div class="case-side">
+        <h4>${esc(t('techHighlights'))}</h4>
+        <ul>${(pick(c.highlights) || []).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>
+        <div class="tags">${(c.stack || []).map((s) => `<span class="tag">${esc(s)}</span>`).join('')}</div>
+      </div>
+    </article>`).join('');
+}
+
 function renderFeatured() {
   const featured = DATA.projects.filter((p) => p.featured);
-  $('featuredSection').hidden = !featured.length;
+  renderCases(DATA);
+  $('featuredSection').hidden = !featured.length && !DATA.profile.case_studies?.length;
   $('featured').innerHTML = featured.map(featuredCard).join('');
 }
 

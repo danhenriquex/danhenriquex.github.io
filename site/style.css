@@ -360,3 +360,24 @@ dialog::backdrop { background: rgb(0 0 0 / .65); backdrop-filter: blur(3px); }
 
 /* Keyboard focus on every interactive element */
 a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, .card:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+/* Professional case study: a wide card above the featured projects */
+.cases { display: grid; gap: 16px; margin-bottom: 16px; }
+.case {
+  display: grid; gap: 28px; grid-template-columns: minmax(0, 1fr); padding: 28px;
+  border: 1px solid color-mix(in oklab, var(--primary) 40%, var(--border)); border-radius: calc(var(--radius) * 1.25);
+  background: radial-gradient(90% 120% at 0% 0%, color-mix(in oklab, var(--primary) 10%, transparent), transparent 55%), var(--card);
+}
+@media (min-width: 960px) { .case { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 40px; padding: 32px; } }
+.case h3 { margin-top: 10px; font-size: clamp(19px, 1rem + .6vw, 23px); font-weight: 600; letter-spacing: -.015em; line-height: 1.3; }
+.case-summary { margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: var(--muted-foreground); }
+.case .contrib { margin: 16px 0 0; font-size: 14px; line-height: 1.55; color: var(--secondary-foreground); }
+.case-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 22px 0 0; }
+.case-metrics div { border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; background: color-mix(in oklab, var(--background) 40%, var(--card)); }
+.case-metrics dt { font: 600 20px var(--mono); color: var(--foreground); letter-spacing: -.01em; }
+.case-metrics dd { margin: 4px 0 0; font-size: 12.5px; line-height: 1.4; color: var(--muted-foreground); }
+.case-side h4 { font: 500 12px var(--mono); color: var(--primary); letter-spacing: .02em; margin-bottom: 10px; }
+.case-side ul { margin: 0 0 18px; padding-left: 18px; display: grid; gap: 10px; }
+.case-side li { font-size: 14px; line-height: 1.55; color: var(--secondary-foreground); }
+.case .cat { flex-direction: column-reverse; align-items: flex-start; gap: 10px; }
+.kind { white-space: nowrap; }

@@ -7,9 +7,9 @@
     "es": "Ingeniero de IA y Software"
   },
   "lead": {
-    "en": "I build LLM applications, RAG systems and AI agents — from architecture to production.",
-    "pt": "Construo aplicações com LLMs, sistemas RAG e agentes de IA — da arquitetura à produção.",
-    "es": "Construyo aplicaciones con LLMs, sistemas RAG y agentes de IA — de la arquitectura a producción."
+    "en": "I build AI systems and data pipelines — from agents and RAG to ETL and backends in production.",
+    "pt": "Construo sistemas de IA e pipelines de dados — de agentes e RAG a ETL e backends em produção.",
+    "es": "Construyo sistemas de IA y pipelines de datos — de agentes y RAG a ETL y backends en producción."
   },
   "tagline": {
     "en": "My software engineering background brings architecture, code quality and continuous delivery to every AI project.",
@@ -46,15 +46,15 @@
   },
   "about": {
     "en": [
-      "I'm an AI & Software Engineer focused on LLM applications, RAG systems, multi-agent workflows and data pipelines. Most recently I led the AI solutions of a sales team, building a conversational SDR agent end to end on Google Cloud.",
+      "I'm an AI & Software Engineer focused on LLM applications, RAG systems, multi-agent workflows and data pipelines. I also work on data engineering and backend: I built a Dagster + PostgreSQL ETL pipeline that OCRs and analyzes the Paraíba Official Gazette, and most recently I led the AI solutions of a sales team on Google Cloud.",
       "I started out in software development — years of React, TypeScript and Java — so I care about architecture, maintainability and delivery, not only model behavior. I'm completing a Master's in Computer Science with an emphasis on AI at UFPB (expected January 2027)."
     ],
     "pt": [
-      "Sou Engenheiro de IA e Software, com foco em aplicações com LLMs, sistemas RAG, fluxos multiagente e pipelines de dados. Mais recentemente, liderei as soluções de IA de um time comercial, construindo de ponta a ponta um agente SDR conversacional na Google Cloud.",
+      "Sou Engenheiro de IA e Software, com foco em aplicações com LLMs, sistemas RAG, fluxos multiagente e pipelines de dados. Também atuo em engenharia de dados e backend: construí um pipeline ETL com Dagster e PostgreSQL que extrai (OCR) e analisa o Diário Oficial da Paraíba e, mais recentemente, liderei as soluções de IA de um time comercial na Google Cloud.",
       "Comecei no desenvolvimento de software — anos de React, TypeScript e Java —, por isso cuido de arquitetura, manutenibilidade e entrega, e não só do comportamento do modelo. Estou concluindo o Mestrado em Informática com ênfase em IA na UFPB (previsão: janeiro de 2027)."
     ],
     "es": [
-      "Soy Ingeniero de IA y Software, enfocado en aplicaciones con LLMs, sistemas RAG, flujos multiagente y pipelines de datos. Recientemente lideré las soluciones de IA de un equipo comercial, construyendo de punta a punta un agente SDR conversacional en Google Cloud.",
+      "Soy Ingeniero de IA y Software, enfocado en aplicaciones con LLMs, sistemas RAG, flujos multiagente y pipelines de datos. También trabajo en ingeniería de datos y backend: construí un pipeline ETL con Dagster y PostgreSQL que extrae (OCR) y analiza el Diario Oficial de Paraíba y, recientemente, lideré las soluciones de IA de un equipo comercial en Google Cloud.",
       "Empecé en el desarrollo de software — años de React, TypeScript y Java —, por eso cuido la arquitectura, la mantenibilidad y la entrega, no solo el comportamiento del modelo. Estoy terminando la Maestría en Informática con énfasis en IA en la UFPB (prevista para enero de 2027)."
     ]
   },
@@ -79,6 +79,38 @@
     },
     {
       "group": {
+        "en": "Data & ETL",
+        "pt": "Dados e ETL",
+        "es": "Datos y ETL"
+      },
+      "items": [
+        "ETL",
+        "Dagster",
+        "Kafka",
+        "PySpark",
+        "OCR",
+        "PostgreSQL",
+        "Redis",
+        "n8n"
+      ]
+    },
+    {
+      "group": {
+        "en": "Backend",
+        "pt": "Backend",
+        "es": "Backend"
+      },
+      "items": [
+        "Python",
+        "FastAPI",
+        "Java",
+        "REST APIs",
+        "SQL",
+        "pytest"
+      ]
+    },
+    {
+      "group": {
         "en": "Machine Learning",
         "pt": "Machine Learning",
         "es": "Machine Learning"
@@ -88,21 +120,6 @@
         "TensorFlow",
         "Scikit-learn",
         "MLflow"
-      ]
-    },
-    {
-      "group": {
-        "en": "Data & Automation",
-        "pt": "Dados e Automação",
-        "es": "Datos y Automatización"
-      },
-      "items": [
-        "ETL",
-        "Dagster",
-        "Kafka",
-        "PostgreSQL",
-        "Redis",
-        "n8n"
       ]
     },
     {
@@ -120,13 +137,11 @@
     },
     {
       "group": {
-        "en": "Software Engineering",
-        "pt": "Engenharia de Software",
-        "es": "Ingeniería de Software"
+        "en": "Front-End",
+        "pt": "Front-End",
+        "es": "Front-End"
       },
       "items": [
-        "Python",
-        "Java",
         "TypeScript",
         "React",
         "React Native",
@@ -312,6 +327,101 @@
       "school": "UFPB",
       "start": "2020-07",
       "end": "2024-06"
+    }
+  ],
+  "case_studies": [
+    {
+      "kind": {
+        "en": "Professional work · private repository",
+        "pt": "Trabalho profissional · repositório privado",
+        "es": "Trabajo profesional · repositorio privado"
+      },
+      "org": {
+        "en": "International Cooperation Monitoring System",
+        "pt": "Sistema de Monitoramento da Cooperação Internacional",
+        "es": "Sistema de Monitoreo de la Cooperación Internacional"
+      },
+      "title": {
+        "en": "ETL pipeline with agentic OCR for the Paraíba Official Gazette",
+        "pt": "Pipeline ETL com OCR agêntico para o Diário Oficial da Paraíba",
+        "es": "Pipeline ETL con OCR agéntico para el Diario Oficial de Paraíba"
+      },
+      "summary": {
+        "en": "A Python pipeline that discovers, downloads, OCRs and analyzes every edition of the Paraíba Official Gazette to find international cooperation acts, replacing n8n workflows with a modular monolith orchestrated by Dagster.",
+        "pt": "Pipeline em Python que descobre, baixa, extrai (OCR) e analisa cada edição do Diário Oficial da Paraíba para encontrar atos de cooperação internacional, substituindo workflows do n8n por um monólito modular orquestrado com Dagster.",
+        "es": "Pipeline en Python que descubre, descarga, extrae (OCR) y analiza cada edición del Diario Oficial de Paraíba para encontrar actos de cooperación internacional, reemplazando workflows de n8n por un monolito modular orquestado con Dagster."
+      },
+      "contribution": {
+        "en": "Lead developer: designed the architecture, wrote the specs and ADRs, and built the queue, OCR routing, LLM detection, deployment and observability.",
+        "pt": "Desenvolvedor principal: desenhei a arquitetura, escrevi as specs e os ADRs e construí a fila, o roteamento de OCR, a detecção com LLM, o deploy e a observabilidade.",
+        "es": "Desarrollador principal: diseñé la arquitectura, escribí las specs y los ADRs y construí la cola, el enrutamiento de OCR, la detección con LLM, el despliegue y la observabilidad."
+      },
+      "highlights": {
+        "en": [
+          "ETL backbone: a transactional PostgreSQL queue with atomic claims, leases and a reaper; ports and adapters; versioned SQL migrations; no ORM.",
+          "Agentic OCR: OCR engines benchmarked on WER, coverage and table structure (TEDS); per-page routing sends weak MinerU pages to multimodal LLMs under a daily cost cap.",
+          "Two-stage LLM act detection (classification, then schema-validated extraction), delivered to the backend through a versioned contract.",
+          "Dagster sensors, schedules, monthly backfill partitions and asset checks; Discord alerts; deployed with Docker Compose on Coolify with S3-compatible storage."
+        ],
+        "pt": [
+          "Base do ETL: fila transacional em PostgreSQL com claim atômico, lease e reaper; portas e adaptadores; migrações SQL versionadas; sem ORM.",
+          "OCR agêntico: motores de OCR avaliados por WER, cobertura e estrutura de tabelas (TEDS); roteamento por página manda as páginas fracas da MinerU para LLMs multimodais, sob um teto diário de custo.",
+          "Detecção de atos em dois estágios com LLM (classificação e, depois, extração validada por esquema), entregue ao backend por um contrato versionado.",
+          "Sensors, schedules, backfill mensal por partição e asset checks no Dagster; alertas no Discord; deploy com Docker Compose no Coolify e storage compatível com S3."
+        ],
+        "es": [
+          "Base del ETL: cola transaccional en PostgreSQL con claim atómico, lease y reaper; puertos y adaptadores; migraciones SQL versionadas; sin ORM.",
+          "OCR agéntico: motores de OCR evaluados por WER, cobertura y estructura de tablas (TEDS); el enrutamiento por página envía las páginas débiles de MinerU a LLMs multimodales, con un tope diario de costo.",
+          "Detección de actos en dos etapas con LLM (clasificación y luego extracción validada por esquema), entregada al backend mediante un contrato versionado.",
+          "Sensors, schedules, backfill mensual por partición y asset checks en Dagster; alertas en Discord; despliegue con Docker Compose en Coolify y almacenamiento compatible con S3."
+        ]
+      },
+      "metrics": [
+        {
+          "value": "250/251",
+          "label": {
+            "en": "2024 editions extracted in the backfill",
+            "pt": "edições de 2024 extraídas no backfill",
+            "es": "ediciones de 2024 extraídas en el backfill"
+          }
+        },
+        {
+          "value": "85%",
+          "label": {
+            "en": "of acts found on the held-out test set (81 of 95)",
+            "pt": "dos atos encontrados no conjunto de teste (81 de 95)",
+            "es": "de los actos encontrados en el conjunto de prueba (81 de 95)"
+          }
+        },
+        {
+          "value": "77%",
+          "label": {
+            "en": "per-field extraction accuracy",
+            "pt": "de acerto por campo na extração",
+            "es": "de acierto por campo en la extracción"
+          }
+        },
+        {
+          "value": "12 · 26",
+          "label": {
+            "en": "specs and ADRs documenting the decisions",
+            "pt": "specs e ADRs documentando as decisões",
+            "es": "specs y ADRs que documentan las decisiones"
+          }
+        }
+      ],
+      "stack": [
+        "Python",
+        "Dagster",
+        "PostgreSQL",
+        "MinerU",
+        "Multimodal LLMs",
+        "OpenRouter",
+        "Docker Compose",
+        "Coolify",
+        "pytest",
+        "Testcontainers"
+      ]
     }
   ],
   "featured": [

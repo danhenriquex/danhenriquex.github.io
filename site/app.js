@@ -91,7 +91,10 @@ function renderProfile({ profile, generated_at }) {
   const cv = pick(profile.cv);
   const cvBtn = cv ? `<a class="btn" href="${esc(cv)}" download title="${esc(t('cvTitle'))}">${esc(t('cv'))} ↓</a>` : '';
   $('heroCta').innerHTML = `<a class="btn primary" href="#featuredSection" id="seeProjects">${esc(t('seeProjects'))}</a>`
-    + cvBtn + `<a class="btn" href="#contact" data-scroll="contact">${esc(t('contactMe'))}</a>`;
+    + cvBtn + (profile.contact || profile.email
+      ? `<a class="btn" href="#contact" data-scroll="contact">${esc(t('contactMe'))}</a>`
+      : links.map((l) => ext(l, 'btn')).join(''));
+  $('navContact').hidden = !(profile.contact || profile.email);
 
   // Contact section at the end of the page.
   const c = profile.contact;

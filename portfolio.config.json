@@ -11,7 +11,6 @@
     "pt": "cv/Danilo_Henrique_CV_PT.pdf",
     "es": "cv/Danilo_Henrique_CV_EN.pdf"
   },
-  "email": "danilohssantana@gmail.com",
   "links": [
     {
       "label": "GitHub",
@@ -22,18 +21,6 @@
       "url": "https://www.linkedin.com/in/danilo-henrique-santana/"
     }
   ],
-  "contact": {
-    "title": {
-      "en": "Interested in working together?",
-      "pt": "Vamos trabalhar juntos?",
-      "es": "¿Trabajamos juntos?"
-    },
-    "text": {
-      "en": "I'm open to opportunities in AI engineering, LLM applications in production and data systems.",
-      "pt": "Estou aberto a oportunidades em engenharia de IA, aplicações com LLMs em produção e sistemas de dados.",
-      "es": "Estoy abierto a oportunidades en ingeniería de IA, aplicaciones con LLMs en producción y sistemas de datos."
-    }
-  },
   "about": {
     "pt": [
       "Sou Engenheiro de IA e Software. Trabalho com aplicações de LLMs, sistemas RAG e agentes de IA, e também com backend e pipelines de dados.",

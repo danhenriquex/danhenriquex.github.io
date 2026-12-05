@@ -70,6 +70,7 @@ button { font: inherit; color: inherit; }
 .langs-switch button[aria-pressed="true"] { background: var(--secondary); color: var(--foreground); }
 .topnav a { transition: color .15s; }
 .navcontact { color: var(--muted-foreground); }
+.navcontact[hidden] { display: none; }
 @media (max-width: 600px) { #navLinks { display: none; } }
 @media (max-width: 480px) { .topnav { gap: 14px; font-size: 15px; } .tab { padding: 6px 14px; } .langs-switch button { padding: 5px 9px; font-size: 12px; } }
 
